@@ -1,0 +1,6 @@
+# Brand-new highly optimized robots.txt for search engines
+User-agent: *
+Allow: /
+
+# Link to your XML sitemap to accelerate indexing in Google Search Console
+Sitemap: https://shivam-portfolio-design.vercel.app/sitemap.xml
